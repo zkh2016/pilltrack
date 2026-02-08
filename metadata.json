@@ -1,0 +1,5 @@
+{
+  "name": "PillTrack - Smart Medication Reminders",
+  "description": "A clean, iOS-inspired medication tracking app that helps you remember doses with pre- and post-reminder windows, detailed logs, and a minimalist design.",
+  "requestFramePermissions": []
+}
